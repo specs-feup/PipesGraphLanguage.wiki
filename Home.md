@@ -65,6 +65,13 @@ Ex of a Component, source:
 	(ID | INT | STRING | WS | '(' | ')' | ',' | '.' | '!' | '?' | '[' | ']' | '+' | '-' | '/' | '*' | '<' | '>' | ':' | '=' | '%')+
 ;`
 
+* **Import**: Here you should write something to be imported to your classes. `Import:
+  'import' name = Anything
+;`
+
+* **Param**: Here you should write a variable needed to your code. `Param:
+	'param' '{' value=Anything '}'
+;`
 
 
 

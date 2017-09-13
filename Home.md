@@ -10,16 +10,8 @@ The framework was developed in Eclipse, using [xtext](https://eclipse.org/Xtext/
 
 ##How to use it
 
-Pipes are **Component**s. A **Component** is one and only one of these: **Source**, a **Filter** or a **Sink**. 
-* **Source**: A component in which a sequence of transitions starts. It has a name, one or more output **Port**s _outPorts_, a default method, _code_, that supports any sequence of characters between **/#** and **/#** and may have one or more input **Port**s _inPorts_.
-
-`	'source' name=ID '{'
-	('in:' inPorts+=Port+)?
-	'out:' outPorts+=Port+
-	'method:' code=CODE
-	'}'`
-
-Ex: 
+Pipes are **Component**s. A **Component** is one and only one of these: **Source**, a **Filter** or a **Sink**. It always contains a default method. This method is any sequence of characters between **/#** and **#/** that is going to be run just like it is written by the user.
+Ex of a Component, source: 
 
 
 	source File{
@@ -40,7 +32,17 @@ Ex:
 
 	}
 
-* **Filter**: A component that can be either the source or the target of a transition. It has a name, one or more input **Port**s _inPorts_, one or more output **Port**s _outPorts_, a default method and _code_, that supports any sequence of characters between **/#** and **/#**.
+**Note**: If any import in required to run the **method** you should add it as an **Import**. If any variable is required to run it, you should add it as a **Param**.
+
+* **Source**: A component in which a sequence of transitions starts. It has a name, one or more output **Port**s _outPorts_, a default method, _code_, and may have one or more input **Port**s _inPorts_.
+
+`	'source' name=ID '{'
+	('in:' inPorts+=Port+)?
+	'out:' outPorts+=Port+
+	'method:' code=CODE
+	'}'`
+
+* **Filter**: A component that can be either the source or the target of a transition. It has a name, one or more input **Port**s _inPorts_, one or more output **Port**s _outPorts_, a default method and _code_.
 
 `	'filter' name=ID '{'
 	'in:' inPorts+=Port+
@@ -48,13 +50,20 @@ Ex:
 	'method:' code=CODE
 	'}'`
 
-* **Sink**: A component in which a sequence of transitions finishes. It has a name, one or more input **Port**s _inPorts_, a default method and _code_, that supports any sequence of characters between **/#** and **/#** and it may have one or more output **Port**s _outPorts_.
+* **Sink**: A component in which a sequence of transitions finishes. It has a name, one or more input **Port**s _inPorts_, a default method and _code_ and it may have one or more output **Port**s _outPorts_.
 
 `	'sink' name=ID '{'
 	'in:' inPorts+=Port+
 	('out:' outPorts+=Port+)?
 	'method:' code=CODE
 	'}'`
+
+
+
+* **Port**: A port has a name and a type. 
+`'port' '{' name=ID type=Anything '}'` where `Anything:
+	(ID | INT | STRING | WS | '(' | ')' | ',' | '.' | '!' | '?' | '[' | ']' | '+' | '-' | '/' | '*' | '<' | '>' | ':' | '=' | '%')+
+;`
 
 
 

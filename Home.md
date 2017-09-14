@@ -71,7 +71,8 @@ Ex of a Component, source:
 
 Ex:
 
-import java.util.HashMap
+
+	import java.util.HashMap
 
 * **Param**: Here you should write a variable needed to your code. `Param:
 	'param' '{' value=Anything '}'
@@ -79,7 +80,8 @@ import java.util.HashMap
 
 Ex:
 
-param {int a = 1}
+
+	param {int a = 1}
 
 * **Instance**: An instance is a declaration of one of your actual pipes. They must be of one and only one of the types of **Component** (**Sink** or **Filter** or **Source**) you have specified previously, have a name so you can refer to them later and, if you want to override the method you previously wrote for their Component, you should write it after the name. ` Instance:
 	component=[Component] name=ID 
@@ -87,7 +89,8 @@ param {int a = 1}
 
 Ex (without override): 
 
-Avg filter1
+
+	Avg filter1
 
 Ex (with override):
 

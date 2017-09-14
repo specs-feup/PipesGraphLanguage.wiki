@@ -92,23 +92,23 @@ Avg filter1
 Ex (with override):
 
 
-> Sort sort1 /#
->     boolean swapped = true;
->     int j = 0;
->     int tmp;
->     while (swapped) {
->         swapped = false;
->         j++;
->         for (int i = 0; i < sort_in1.length - j; i++) {
->             if (sort_in1[i] > sort_in1[i + 1]) {
->                 tmp = array[i];
->                 sort_in1[i] = sort_in1[i + 1];
->                 sort_in1[i + 1] = tmp;
->                 swapped = true;
->             }
->         }
->     }
->     sort_out1 = sort_in1;
-> #/
+	 Sort sort1 /#
+	     boolean swapped = true;
+	     int j = 0;
+	     int tmp;
+	     while (swapped) {
+	         swapped = false;
+	         j++;
+	         for (int i = 0; i < sort_in1.length - j; i++) {
+	             if (sort_in1[i] > sort_in1[i + 1]) {
+	                 tmp = array[i];
+	                 sort_in1[i] = sort_in1[i + 1];
+	                 sort_in1[i + 1] = tmp;
+	                 swapped = true;
+	             }
+	         }
+	     }
+	     sort_out1 = sort_in1;
+	 #/
 
 

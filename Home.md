@@ -73,6 +73,10 @@ Ex of a Component, source:
 	'param' '{' value=Anything '}'
 ;`
 
+* **Instance**: An instance is a declaration of one of your actual pipes. They must be of one and only one of the types of **Component** (**Sink** or **Filter** or **Source**) you have specified previously, have a name so you can refer to them later and, if you want to override the method you previously wrote for their Component, you should write it after the name. ` Instance:
+	component=[Component] name=ID 
+	(code=CODE)?;`
+
 
 
 

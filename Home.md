@@ -69,14 +69,45 @@ Ex of a Component, source:
   'import' name = Anything
 ;`
 
+Ex:
+
+import java.util.HashMap
+
 * **Param**: Here you should write a variable needed to your code. `Param:
 	'param' '{' value=Anything '}'
 ;`
+
+Ex:
+
+param {int a = 1}
 
 * **Instance**: An instance is a declaration of one of your actual pipes. They must be of one and only one of the types of **Component** (**Sink** or **Filter** or **Source**) you have specified previously, have a name so you can refer to them later and, if you want to override the method you previously wrote for their Component, you should write it after the name. ` Instance:
 	component=[Component] name=ID 
 	(code=CODE)?;`
 
+Ex (without override): 
 
+Avg filter1
+
+Ex (with override):
+
+Sort sort1 /#
+    boolean swapped = true;
+    int j = 0;
+    int tmp;
+    while (swapped) {
+        swapped = false;
+        j++;
+        for (int i = 0; i < sort_in1.length - j; i++) {
+            if (sort_in1[i] > sort_in1[i + 1]) {
+                tmp = array[i];
+                sort_in1[i] = sort_in1[i + 1];
+                sort_in1[i + 1] = tmp;
+                swapped = true;
+            }
+        }
+    }
+    sort_out1 = sort_in1;
+#/
 
 

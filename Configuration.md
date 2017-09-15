@@ -2,11 +2,19 @@
 
 This is when you actually write your code. What you settle on your code is going to generate Java code: several Java classes in one package. This package has a default name _pipesgraph_, that you can change, giving a name to your configuration.
 
+The order must be respected (_params_, _imports_, _components_, _instances_, _transitions_). Both _params_ and _imports_ are optional. The order inside _components_ is not important.
+
 
 config { optional_name_of_package
 
 	params { 
 	param ...
+
+		...
+	}
+
+	imports { 
+	import ...
 
 		...
 	}

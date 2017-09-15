@@ -1,5 +1,3 @@
-# DSL for connecting pipes
-
 This work was developed within the investigation scholarship at SPeCS.
 
 ## Introduction

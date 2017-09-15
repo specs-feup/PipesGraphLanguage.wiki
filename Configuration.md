@@ -7,6 +7,7 @@ config { optional_name_of_package
 
 	params { 
 	param ...
+
 		...
 	}
 		
@@ -21,15 +22,20 @@ config { optional_name_of_package
 	sink ...
 	}
 
+		...
+	}
+
 	instances {
 	File f1
-	...
+
+		...
 	}
 	
 	
 	transitions {
 	[f1,file_out1]->[filter1,avg_in1]
-	...
+
+		...
 	}
 
 }

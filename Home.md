@@ -115,3 +115,13 @@ Ex (with override):
 	 #/
 
 
+* **Transition**: Defines a connector between two **Components**. `'['source=[Instance]',' sourcePort=[Port]']''->' '['target=[Instance] ',' targetPort=[Port]']'`. You must choose **Instance** as source, _source_, with the corresponding output **Port**, _sourcePort_, and a target **Instance**, _target_, with the corresponding input **Port**, _targetPort_. This means that, after running the code at _source_ the value of _sourcePort_ will the copied to _targetPort_ just before _target_ runs its code.
+
+Ex:
+
+
+	[f1,file_out1]->[filter1,avg_in1]
+
+
+
+

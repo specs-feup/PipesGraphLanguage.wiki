@@ -8,3 +8,4 @@ Ex:
 	g.invoke();
 	
 
+There is a class called PipeStages where you can add, edit or remove variables and methods that you will need at some point in your programme.

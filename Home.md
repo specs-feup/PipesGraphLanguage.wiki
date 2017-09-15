@@ -8,7 +8,7 @@ Due to the need of simplifying code, a Domain Specific Language for connecting p
 
 The framework was developed in Eclipse, using [xtext](https://eclipse.org/Xtext/).
 
-##How to use it
+## How to use it
 
 Pipes are **Component**s. A **Component** is one and only one of these: **Source**, a **Filter** or a **Sink**. It always contains a default method. This method is any sequence of characters between **/#** and **#/** that is going to be run just like it is written by the user.
 Ex of a Component, source: 

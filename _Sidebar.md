@@ -1,6 +1,7 @@
-# Title
-[Home](https://github.com/specs-feup/DSL-for-pipes/wiki)
+# What is this project about?
+[About](https://github.com/specs-feup/DSL-for-pipes/wiki/DSL-for-connecting-pipes)
 
----
-
-Cool
+#How can I use it?
+[Basics](https://github.com/specs-feup/DSL-for-pipes/wiki/Instructions)
+[Configuration](https://github.com/specs-feup/DSL-for-pipes/wiki/Configuration)
+[Ready to be run](https://github.com/specs-feup/DSL-for-pipes/wiki/How-to-use-it)

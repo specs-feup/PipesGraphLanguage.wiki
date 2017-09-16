@@ -5,20 +5,24 @@ This is when you actually write your code. What you settle on your code is going
 The order must be respected (_params_, _imports_, _components_, _instances_, _transitions_). Both _params_ and _imports_ are optional. The order inside _components_ is not important.
 
 
-	config { optional_name_of_package
+	
+	config { /*optional_name_of_package*/
 
+	//define global variables needed in your blocks
 		params { 
 			param ...
 		
 			...
 		}
 	
+	//define imports needed in your blocks
 		imports { 
 			import ...
 	
 			...
 		}
 			
+	//define your components
 		components {
 		
 			source ...
@@ -30,13 +34,14 @@ The order must be respected (_params_, _imports_, _components_, _instances_, _tr
 			...
 		}
 
+	//instantiate your components
 		instances {
 			File f1
 
 			...
 		}
 	
-	
+	//connect your pipes
 		transitions {
 			[f1,file_out1]->[filter1,avg_in1]
 

@@ -4,5 +4,5 @@
 
 Since it is a generic language, the domain is solely based on the code that the user is free to define for each pipe. A system needs to be component-based to be written in this language. [A component is a reusable program building block that can be combined with other components.](http://whatis.techtarget.com/definition/component)
 
-Pgl was developed in Eclipse, using [Xtext](https://eclipse.org/Xtext/). You must install Xtext, it and you should read its tutorials before you try to understand this project.
+Pgl was developed in Eclipse, using [Xtext](https://eclipse.org/Xtext/). You must install Xtext and you should read its tutorials before you try to understand this project.
 

@@ -1,17 +1,19 @@
 ## Elements
 
 Pipes are **Component**s. A **Component** is one and only one of these: **Source**, a **Filter** or a **Sink**. It always contains a default method. This method is any sequence of characters between **/#** and **#/** that is going to be run just like it is written by the user.
-Ex of a Component, source: 
 
+Example of a Component, source: 
 
+	//define the type of component and the name (Capital letter should be respected because of Java classes' properties)
 	source File{
-
+	//define input ports if needed (not very common in source declaration)
+	//define output ports
 	out:
 
 	 port {file_out1 int[]} 
 
 	 port {file_out2 int}
-
+	//define the default block of code of this component
 	method: /#
 	Scanner s = new Scanner(new File("input.txt"));
 	file_out1 = new int[s.nextInt()];
@@ -26,29 +28,9 @@ Ex of a Component, source:
 
 * **Source**: A component in which a sequence of transitions starts. It has a name, one or more output **Port**s _outPorts_, a default method, _code_, and may have one or more input **Port**s _inPorts_.
 
-`	'source' name=ID '{'
-	('in:' inPorts+=Port+)?
-	'out:' outPorts+=Port+
-	'method:' code=CODE
-	'}'`
-
 * **Filter**: A component that can be either the source or the target of a transition. It has a name, one or more input **Port**s _inPorts_, one or more output **Port**s _outPorts_, a default method and _code_.
 
-`	'filter' name=ID '{'
-	'in:' inPorts+=Port+
-	'out:' outPorts+=Port+
-	'method:' code=CODE
-	'}'`
-
 * **Sink**: A component in which a sequence of transitions finishes. It has a name, one or more input **Port**s _inPorts_, a default method and _code_ and it may have one or more output **Port**s _outPorts_.
-
-`	'sink' name=ID '{'
-	'in:' inPorts+=Port+
-	('out:' outPorts+=Port+)?
-	'method:' code=CODE
-	'}'`
-
-
 
 * **Port**: A port has a name and a type. 
 `'port' '{' name=ID type=Anything '}'` where `Anything:

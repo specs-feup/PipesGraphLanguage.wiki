@@ -2,6 +2,8 @@
 [About](https://github.com/specs-feup/DSL-for-pipes/wiki/DSL-for-connecting-pipes)
 
 # How can I use it?
+[Before you start](https://github.com/specs-feup/DSL-for-pipes/wiki/Before-you-start-coding)
+
 [Basics](https://github.com/specs-feup/DSL-for-pipes/wiki/Instructions)
 
 [Configuration](https://github.com/specs-feup/DSL-for-pipes/wiki/Configuration)

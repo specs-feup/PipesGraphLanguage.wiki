@@ -6,13 +6,16 @@ Example of a Component, source:
 
 	//define the type of component and the name (Capital letter should be respected because of Java classes' properties)
 	source File{
+
 	//define input ports if needed (not very common in source declaration)
+
 	//define output ports
 	out:
 
 	 port {file_out1 int[]} 
 
 	 port {file_out2 int}
+
 	//define the default block of code of this component
 	method: /#
 	Scanner s = new Scanner(new File("input.txt"));

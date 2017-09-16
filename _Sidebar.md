@@ -1,3 +1,5 @@
+[Home](https://github.com/specs-feup/PipesGraphLanguage/wiki)
+
 # What is this project about?
 [About](https://github.com/specs-feup/DSL-for-pipes/wiki/DSL-for-connecting-pipes)
 

@@ -8,14 +8,14 @@ The order must be respected (_params_, _imports_, _components_, _instances_, _tr
 	
 	config { /*optional_name_of_package*/
 
-	//define global variables needed in your blocks
+	//optionally define global variables needed in your blocks
 		params { 
 			param ...
 		
 			...
 		}
 	
-	//define imports needed in your blocks
+	//optionally define imports needed in your blocks
 		imports { 
 			import ...
 	

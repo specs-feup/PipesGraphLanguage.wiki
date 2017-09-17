@@ -1,6 +1,6 @@
 ## Introduction
 
-**Pipes' Graph Language**, **pgl**, is a **Domain Specific Language**, simple and generic, to describe component-based software architecture through the declaration of pipes, _components_, and their connections, through _connectors_.  Pgl gives the user a Java package (with classes written in dynamic Java code) ready to be added to any Java project within only a few steps. It also generates the architecture correspondent **dot file**.
+**Pipes' Graph Language**, **pgl**, is a **Domain Specific Language**, simple and generic, to describe component-based software architecture through the declaration of pipes, _components_, and their connections, _transitions_.  Pgl gives the user a Java package (with classes written in dynamic Java code) ready to be added to any Java project within only a few steps. It also generates the architecture correspondent **dot file**.
 
 ![Dot](https://github.com/specs-feup/PipesGraphLanguage/blob/master/dotfile.dot.png)
 
